@@ -1,0 +1,10 @@
+Adjective1 = input("Enter an adjective: ")
+Adjective2 = input("Enter another adjective: ")
+Adjective3 = input("Enter a third adjective: ")
+Noun1 = input("Enter a noun: ")
+Verb1 = input("Enter a verb in present tense: ")
+
+print(f"Today I went to a {Adjective1} zoo.")
+print(f"In an exhibit I saw a {Noun1}")
+print(f"{Noun1} was {Adjective2} and {Verb1}")
+print(f"I was {Adjective3}!")
